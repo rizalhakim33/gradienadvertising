@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFab from "@/components/WhatsAppFab";
+import GoogleTag from "@/components/GoogleTag";
 import { SITE } from "@/lib/site";
 
 const display = Barlow_Condensed({
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppFab />
+        <GoogleTag />
       </body>
     </html>
   );
